@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thevisionforu.github.io/CAFFENO/sitemap.xml
